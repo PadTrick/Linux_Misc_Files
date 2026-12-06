@@ -118,7 +118,7 @@ echo "All Firmwares are installed !!!"
 
 
 yay -Syyu
-yay -S downgrade python311 --noconfirm
+yay -S downgrade python311 python312 python313 --noconfirm
 
 sudo pacman -S jellyfin-server jellyfin-web
 
